@@ -21,7 +21,7 @@ jobs:
       - name: Setup Android
         uses: android-actions/setup-android@v3
 
-      - name: Install Android SDK
+      - name:  9
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
